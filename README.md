@@ -41,12 +41,15 @@
   <tr>
     <td width="70%">
       <br />
-
-      **Web Developer & AI/ML Undergrad** (2nd year, NIT Sikkim) I am based in
-      Sikkim and like turning ideas into working products, from web apps to
-      safety systems that pair software with hardware. Currently, I'm focusing
-      my energy on building **UniKart** (a campus marketplace) and learning more things to improve my skills.
-
+      <p><b>Web Developer &amp; AI/ML Undergrad</b> (2nd year, NIT Sikkim)</p>
+      <p>
+        I am based in Sikkim and like turning ideas into working products, from
+        web apps to safety systems that pair software with hardware.
+      </p>
+      <p>
+        Currently, I'm focusing my energy on building <b>UniKart</b> (a campus
+        marketplace) and learning more things to improve my skills.
+      </p>
       <br />
     </td>
     <td width="30%" align="center">
